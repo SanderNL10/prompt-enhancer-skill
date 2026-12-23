@@ -9,6 +9,7 @@
     <img src="https://img.shields.io/badge/Models-Any_LLM-222222?style=flat-square" alt="Works with any AI model" />
     <img src="https://img.shields.io/badge/Scope-Strict-222222?style=flat-square" alt="Strict scope" />
     <img src="https://img.shields.io/badge/Output-Plain_Text-222222?style=flat-square" alt="Plain-text output" />
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-No_Resale-222222?style=flat-square" alt="Source-Available No-Resale License" /></a>
   </p>
 
   <p>
@@ -115,6 +116,13 @@ Every run returns three things:
 │   └── prompt-enhancer/
 │       └── SKILL.md   # The whole skill: frontmatter, 5 sections, and the output contract
 ├── README.md          # This file
+├── LICENSE            # Source-Available No-Resale License
 └── assets/
     └── logo.svg       # Repository icon
 ```
+
+---
+
+## License
+
+Copyright © 2026 SanderNL10. **Source-Available No-Resale License.** You may use, fork, modify, and share the skill for free, with attribution and the license text kept intact. You may not sell, resell, or bundle it into a paid product or service without written permission. See [LICENSE](LICENSE).
