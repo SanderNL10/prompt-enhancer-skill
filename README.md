@@ -63,8 +63,10 @@ npx skills add SanderNL10/prompt-enhancer
 Pick your agents when asked. To install for all projects without prompts:
 
 ```bash
-npx skills add SanderNL10/prompt-enhancer -g -a claude-code -a codex -a cursor -a opencode -a antigravity -y
+npx skills add SanderNL10/prompt-enhancer -g -a claude-code -a codex -a antigravity -y
 ```
+
+Codex, Cursor, OpenCode, and the Freebuff CLI all read the shared `~/.agents/skills/` folder, so the `codex` target covers them.
 
 Requires Node.js 22.20 or later. Project installs land in `.agents/skills/prompt-enhancer/`, and Claude Code gets `.claude/skills/prompt-enhancer/`. Add `--copy` if symlinks are not available.
 
@@ -72,19 +74,20 @@ Requires Node.js 22.20 or later. Project installs land in `.agents/skills/prompt
 
 Put `SKILL.md` in a folder named `prompt-enhancer` inside your app's skills directory. The folder name must match the `name:` in the file.
 
-| App | Project folder | Global folder | Invoke |
-| :--- | :--- | :--- | :--- |
-| **Claude Code** | `.claude/skills/prompt-enhancer/` | `~/.claude/skills/prompt-enhancer/` | `/prompt-enhancer` |
-| **Codex** | `.agents/skills/prompt-enhancer/` | `~/.agents/skills/prompt-enhancer/` | `$prompt-enhancer` or `/skills` |
-| **Cursor** | `.agents/skills/prompt-enhancer/` or `.cursor/skills/prompt-enhancer/` | `~/.agents/skills/prompt-enhancer/` or `~/.cursor/skills/prompt-enhancer/` | Agent picks it; see **Customize → Skills** |
-| **OpenCode** | `.opencode/skills/prompt-enhancer/` or `.agents/skills/prompt-enhancer/` | `~/.config/opencode/skills/prompt-enhancer/` or `~/.agents/skills/prompt-enhancer/` | `@prompt-enhancer` |
-| **Antigravity** | `.agents/skills/prompt-enhancer/` | `~/.gemini/config/skills/prompt-enhancer/` or `~/.agents/skills/prompt-enhancer/` | `/prompt-enhancer` |
-| **Freebuff** | `.agents/skills/prompt-enhancer/` | `~/.agents/skills/prompt-enhancer/` | `/prompt-enhancer` |
-| **Any other AI** | Paste the contents of `SKILL.md` into the system prompt or project instructions | | Ask normally |
+| App | Skills folder | Invoke |
+| :--- | :--- | :--- |
+| **Claude Code** | `.claude/skills/` (project) or `~/.claude/skills/` (global) | `/prompt-enhancer` |
+| **Codex** | `.agents/skills/` or `~/.agents/skills/` | `$prompt-enhancer` or `/skills` |
+| **Cursor** | `.agents/skills/` or `~/.agents/skills/` | Agent picks it; see **Customize → Skills** |
+| **OpenCode** | `.agents/skills/` or `~/.agents/skills/` | `@prompt-enhancer` |
+| **Antigravity** | `.agents/skills/` or `~/.agents/skills/` | `/prompt-enhancer` |
+| **Freebuff** | `.agents/skills/`, or **Settings → Skills → Upload** | `/prompt-enhancer` |
+| **Any other AI** | Paste `SKILL.md` into the system prompt or project instructions | Ask normally |
 
-> **Freebuff:** open **Settings → Skills → Upload** and pick `SKILL.md` to sync the skill to your account on web and Desktop. Desktop and the CLI also read `.agents/skills/` in a project.
->
-> On Windows, `~` is your user folder, for example `C:\Users\Sander`.
+- **One shared folder:** Project `.agents/skills/prompt-enhancer/SKILL.md` or global `~/.agents/skills/prompt-enhancer/SKILL.md` works for Codex, Cursor, OpenCode, Antigravity, and the Freebuff CLI.
+- **Native folders also work:** OpenCode reads `.opencode/skills/` and `~/.config/opencode/skills/`; Antigravity reads `~/.gemini/config/skills/`; Cursor reads `.cursor/skills/` and `~/.cursor/skills/`.
+- **Freebuff:** **Settings → Skills → Upload** syncs the skill to your account on web and Desktop.
+- **Windows:** `~` is your user folder, for example `C:\Users\Sander`.
 
 ---
 
