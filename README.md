@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="assets/logo.svg" width="80" height="80" alt="prompt-enhancer icon" />
-  <h1>prompt-enhancer</h1>
+  <img src="assets/logo.svg" width="80" height="80" alt="prompt-enhancer-skill icon" />
+  <h1>prompt-enhancer-skill</h1>
   <p><strong>Turn rough, vague, or bloated prompts into clean, token-efficient prompts that work on any AI model.</strong><br />
   One <code>SKILL.md</code> file: strict scope, zero invented facts, plain-text output that pastes into any chat, agent, or system prompt.</p>
 
@@ -23,9 +23,9 @@
 
 ---
 
-## Why people pick prompt-enhancer
+## Why people pick prompt-enhancer-skill
 
-Most prompts fail for the same few reasons: missing context, scope creep, invented details, and formatting the model has to fight. prompt-enhancer is a single skill file that rewrites the prompt before the model sees it, so every model gets the same clear brief.
+Most prompts fail for the same few reasons: missing context, scope creep, invented details, and formatting the model has to fight. prompt-enhancer-skill is a single skill file that rewrites the prompt before the model sees it, so every model gets the same clear brief.
 
 - **Works on every model:** One prompt structure for frontier reasoning models, standard chat models, small local models (4B–14B), coding agents, and image or video generators. No model-specific hacks.
 - **Zero invented facts:** Factual, research, and coding prompts get an explicit rule to use only the provided context or verified facts, and to name what is missing instead of guessing.
@@ -57,13 +57,13 @@ Most prompts fail for the same few reasons: missing context, scope creep, invent
 Install with the open [`skills` CLI](https://github.com/vercel-labs/skills). It supports Claude Code, Codex, Cursor, OpenCode, Antigravity, and [75+ other agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md):
 
 ```bash
-npx skills add SanderNL10/prompt-enhancer
+npx skills add SanderNL10/prompt-enhancer-skill
 ```
 
 Pick your agents when asked. To install for all projects without prompts:
 
 ```bash
-npx skills add SanderNL10/prompt-enhancer -g -a claude-code -a codex -a antigravity -y
+npx skills add SanderNL10/prompt-enhancer-skill -g -a claude-code -a codex -a antigravity -y
 ```
 
 Codex, Cursor, OpenCode, and the Freebuff CLI all read the shared `~/.agents/skills/` folder, so the `codex` target covers them.
