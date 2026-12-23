@@ -10,5 +10,5 @@ Turns rough ideas into clean, token-efficient prompts for any AI model.
 
 ## How to Use
 
-Drop `SKILL.md` into the skills folder of your agent or coding tool, or paste its contents into a system prompt.
-Then ask the model to improve, rewrite, optimize, or debug any prompt.
+Drop `SKILL.md` into a skill folder for your agent (for example, `.claude/skills/prompt-enhancer/SKILL.md`), or paste its contents into a system prompt.  
+Then ask the model to improve, rewrite, or debug any prompt.
