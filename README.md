@@ -72,22 +72,21 @@ Requires Node.js 22.20 or later. Project installs land in `.agents/skills/prompt
 
 ### Manual install
 
-Put `SKILL.md` in a folder named `prompt-enhancer` inside your app's skills directory. The folder name must match the `name:` in the file.
+Put [`SKILL.md`](skills/prompt-enhancer/SKILL.md) in a folder named `prompt-enhancer` inside your app's skills folder. The folder name must match the `name:` in the file.
 
-| App | Skills folder | Invoke |
+| App | Project folder | Invoke |
 | :--- | :--- | :--- |
-| **Claude Code** | `.claude/skills/` (project) or `~/.claude/skills/` (global) | `/prompt-enhancer` |
-| **Codex** | `.agents/skills/` or `~/.agents/skills/` | `$prompt-enhancer` or `/skills` |
-| **Cursor** | `.agents/skills/` or `~/.agents/skills/` | Agent picks it; see **Customize → Skills** |
-| **OpenCode** | `.agents/skills/` or `~/.agents/skills/` | `@prompt-enhancer` |
-| **Antigravity** | `.agents/skills/` or `~/.agents/skills/` | `/prompt-enhancer` |
-| **Freebuff** | `.agents/skills/`, or **Settings → Skills → Upload** | `/prompt-enhancer` |
+| **Claude Code** | `.claude/skills/prompt-enhancer/` | `/prompt-enhancer` |
+| **Codex** | `.agents/skills/prompt-enhancer/` | `$prompt-enhancer` or `/skills` |
+| **Cursor** | `.agents/skills/prompt-enhancer/` | Agent picks it; see **Customize → Skills** |
+| **OpenCode** | `.agents/skills/prompt-enhancer/` | `@prompt-enhancer` |
+| **Antigravity** | `.agents/skills/prompt-enhancer/` | `/prompt-enhancer` |
+| **Freebuff** | `.agents/skills/prompt-enhancer/` | `/prompt-enhancer` |
 | **Any other AI** | Paste `SKILL.md` into the system prompt or project instructions | Ask normally |
 
-- **One shared folder:** Project `.agents/skills/prompt-enhancer/SKILL.md` or global `~/.agents/skills/prompt-enhancer/SKILL.md` works for Codex, Cursor, OpenCode, Antigravity, and the Freebuff CLI.
+- **All projects:** Use the same folder in your home directory: `~/.claude/skills/prompt-enhancer/` or `~/.agents/skills/prompt-enhancer/`. On Windows, `~` is your user folder, for example `C:\Users\Sander`.
+- **Freebuff:** **Settings → Skills → Upload** also works and syncs the skill to your account on web and Desktop.
 - **Native folders also work:** OpenCode reads `.opencode/skills/` and `~/.config/opencode/skills/`; Antigravity reads `~/.gemini/config/skills/`; Cursor reads `.cursor/skills/` and `~/.cursor/skills/`.
-- **Freebuff:** **Settings → Skills → Upload** syncs the skill to your account on web and Desktop.
-- **Windows:** `~` is your user folder, for example `C:\Users\Sander`.
 
 ---
 
@@ -112,8 +111,10 @@ Every run returns three things:
 ## Project Layout
 
 ```text
-├── SKILL.md        # The whole skill: frontmatter, 5 sections, and the output contract
-├── README.md       # This file
+├── skills/
+│   └── prompt-enhancer/
+│       └── SKILL.md   # The whole skill: frontmatter, 5 sections, and the output contract
+├── README.md          # This file
 └── assets/
-    └── logo.svg    # Repository icon
+    └── logo.svg       # Repository icon
 ```
