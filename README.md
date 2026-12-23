@@ -72,7 +72,7 @@ Requires Node.js 22.20 or later. Project installs land in `.agents/skills/prompt
 
 ### Manual install
 
-Put [`SKILL.md`](skills/prompt-enhancer/SKILL.md) in a folder named `prompt-enhancer` inside your app's skills folder. The folder name must match the `name:` in the file.
+Put [`SKILL.md`](skills/prompt-enhancer/SKILL.md) in a folder named `prompt-enhancer` inside your app's skills folder. The folder name must match the `name:` in the file. The repository is `prompt-enhancer-skill`; the skill itself is named `prompt-enhancer` and runs as `/prompt-enhancer`.
 
 | App | Project folder | Invoke |
 | :--- | :--- | :--- |
